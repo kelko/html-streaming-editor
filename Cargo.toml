@@ -20,7 +20,7 @@ snafu = { version = "0.9.1" }
 clap = { version = "4.6", features = ["derive"] }
 exitcode = "1.1.2"
 log = "0.4"
-pretty_env_logger = "0.5.0"
+pretty_env_logger = "0.6.0"
 rctree = "0.6.0"
 html-escape = "0.3.0"
 regex = "1.12"
